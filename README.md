@@ -101,3 +101,6 @@ Expected health response:
 - [ ] Capture screenshots of Jenkins stages/console output and the running application.
 - [ ] Add screenshots to a `screenshots/` folder in the repository.
 - [ ] Submit the GitHub repository URL using the internship submission link.
+
+
+Automatic Jenkins polling test.
